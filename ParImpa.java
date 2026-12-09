@@ -18,5 +18,4 @@ public class ParImpa {
 
         sc.close();
     }
-
 }
