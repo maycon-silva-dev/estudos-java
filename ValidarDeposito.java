@@ -13,5 +13,7 @@ public class ValidarDeposito {
       n = sc.nextInt();
     }
     System.out.println("você depositou: " + n);
+    
+    sc.close();
   }
 }

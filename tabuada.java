@@ -12,6 +12,7 @@ public class tabuada {
 
 
     }
+    sc.close();
   }
 
 }
