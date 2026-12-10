@@ -25,5 +25,6 @@ public class Maior{
         else{
             System.out.println("O número maior é: " + c);
         }
+        sc.close();
     }
 }
