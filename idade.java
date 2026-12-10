@@ -19,5 +19,6 @@ public class idade {
             } else if (idade >= 60){
                 System.out.println("idoso");
             }
+        sc.close();
     }
 }
